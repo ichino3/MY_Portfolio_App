@@ -215,8 +215,7 @@ Figma：<https://www.figma.com/design/FxN8OX0agSUqBtGtiS7s16/figma_ichino3?node-
 - [✔] 立ち上がり回数表示機能<br>
 
 ### ER図
-[![Image from Gyazo](https://i.gyazo.com/58fecc7f88bed02cbe21f70ef98dd60d.png)](https://gyazo.com/58fecc7f88bed02cbe21f70ef98dd60d)
-
+[![Image from Gyazo](https://i.gyazo.com/9fb834bcc7cdee12ca2add1644654190.png)](https://gyazo.com/9fb834bcc7cdee12ca2add1644654190)
 
 
 ### 本サービスの概要（700文字以内）
@@ -228,26 +227,24 @@ Figma：<https://www.figma.com/design/FxN8OX0agSUqBtGtiS7s16/figma_ichino3?node-
 ・ご褒美：行動する動機を作る(立ち上がった回数カウント)<br>
 ・回数表示：目標までの進捗を確認する
 
-### テーブル詳細
-#### ご褒美テーブル（Rewards）
-　・RewardID：主キー / int型 / ご褒美ID
-　・Reward：str型 / ご褒美内容
-　・GoalStandUp：int型 / 目標立ち上がり回数
-　・CurrentStandUp：int型 / 現在の立ち上がり回数
-#### ポモドーロテーブル（Pomodoros）
-　・PomodoroId：主キー / int型 / ポモドーロID
-　・SetCount：int型 / ポモドーロのセット数
-　・StandUp：int型 / 立ち上がり回数
-　・StudyTime：time型 / 実行時間
-　・RestTime：time型 / 休憩時間
+### localStorage詳細
+#### ご褒美（Reward）
+　・reward：str型 / ご褒美内容
+　・goal_standUp：int型 / 目標立ち上がり回数
+#### ポモドーロ（Pomodoro）
+　・set_count：int型 / ポモドーロのセット数
+　・study_time：int型 / 実行時間
+　・rest_time：int型 / 休憩時間
+#### 結果（Result）
+　・stand_up：int型 / 立ち上がり回数
 
 ### ER図の注意点
 - [✔] 最新のER図スクリーンショットがPRに掲載されているか
-- [✔] テーブル名は複数形になっているか
-- [✔] カラムの型は記載されているか
-- [✔] 外部キーは適切か
-- [✔] リレーションは正しく描かれているか
-- [✔] 多対多の関係になっていないか
-- [✔] STIを使用していないか
-- [✔] postsテーブルに post_name のような命名をしていないか
+- [-] テーブル名は複数形になっているか
+- [-] カラムの型は記載されているか
+- [-] 外部キーは適切か
+- [-] リレーションは正しく描かれているか
+- [-] 多対多の関係になっていないか
+- [-] STIを使用していないか
+- [-] postsテーブルに post_name のような命名をしていないか
 
